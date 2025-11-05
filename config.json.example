@@ -1,0 +1,7 @@
+{
+  "merchantId": "YOUR_MERCHANT_ID",
+  "account": "internet",
+  "sharedSecret": "YOUR_SHARED_SECRET",
+  "responseUrl": "http://localhost:3000/response",
+  "sandboxUrl": "https://pay.sandbox.realexpayments.com/pay"
+}
